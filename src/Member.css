@@ -1,0 +1,9 @@
+.member-card {
+  border: 1px solid #c71dd3;
+  border-radius: 20px;
+  background-color: hwb(40 18% 10%);
+  flex-wrap: wrap;
+  padding: 20px;
+  width: 200px;
+  /* box-shadow: 5px 5px 15px 5px hsl(127, 59%, 49%); */
+}

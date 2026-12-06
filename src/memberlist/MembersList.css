@@ -1,0 +1,16 @@
+.members-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content:flex-start;
+  overflow: scroll;
+  height: 400px;
+  gap: 20px 60px;
+}
+.button-Flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgb(44, 164, 194);
+}
